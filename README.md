@@ -9,7 +9,7 @@ This repository only holds the listing of the **remote Taskvas MCP server** for 
 | | |
 | --- | --- |
 | Registry name | `io.github.prismatich/taskvas` |
-| URL | `https://taskvas.prismatich.com/api/mcp` |
+| URL | `https://taskvas.com/api/mcp` |
 | Transport | Streamable HTTP |
 | Authentication | OAuth (authorization code + PKCE, dynamic client registration) |
 
@@ -21,7 +21,7 @@ You need a Taskvas account: [create one at taskvas.com](https://taskvas.com).
 
 **Claude** (Settings → Connectors → Add custom connector)
 
-1. URL: `https://taskvas.prismatich.com/api/mcp`.
+1. URL: `https://taskvas.com/api/mcp`.
 2. Leave Client ID and Client Secret empty: the client registers itself automatically.
 3. Sign in to Taskvas if asked, check the account, choose the permissions and authorize.
 
@@ -33,7 +33,7 @@ Add a remote MCP server with the same URL and start the OAuth sign-in. For clien
 {
   "mcpServers": {
     "taskvas": {
-      "url": "https://taskvas.prismatich.com/api/mcp"
+      "url": "https://taskvas.com/api/mcp"
     }
   }
 }
@@ -55,7 +55,7 @@ Add a remote MCP server with the same URL and start the OAuth sign-in. For clien
 
 Taskvas organiza tus proyectos y tu equipo en un solo espacio y los conecta con tu asistente de IA. Este repositorio solo contiene la ficha (`server.json`) del servidor MCP remoto de Taskvas para el registro oficial de MCP; no contiene código de Taskvas.
 
-- URL del servidor: `https://taskvas.prismatich.com/api/mcp` (Streamable HTTP, OAuth).
+- URL del servidor: `https://taskvas.com/api/mcp` (Streamable HTTP, OAuth).
 - En Claude: Configuración → Conectores → Agregar conector personalizado, pega la URL, deja Client ID y Client Secret vacíos, inicia sesión en Taskvas y autoriza los permisos.
 - En Cursor u otro cliente: agrega un servidor MCP remoto con la misma URL e inicia OAuth.
 - Revocar: Taskvas → Configuración → MCP.

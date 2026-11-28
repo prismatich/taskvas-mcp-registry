@@ -3,7 +3,7 @@
   "name": "io.github.prismatich/taskvas",
   "title": "Taskvas",
   "description": "Manage Taskvas projects, tasks, sprints, documents, roadmaps and notes from your AI assistant.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://taskvas.com",
   "repository": {
     "url": "https://github.com/prismatich/taskvas-mcp-registry",
@@ -24,7 +24,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://taskvas.prismatich.com/api/mcp"
+      "url": "https://taskvas.com/api/mcp"
     }
   ]
 }
