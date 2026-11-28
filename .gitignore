@@ -1,0 +1,15 @@
+.env*
+*.pem
+*.key
+*.hex
+mcp-key.*
+key.pem
+*.p8
+*.p12
+*.keystore
+*.jks
+*.sql
+*.dump
+*.bak
+.mcpregistry_*
+.DS_Store

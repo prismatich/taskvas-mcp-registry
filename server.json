@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.prismatich/taskvas",
+  "title": "Taskvas",
+  "description": "Manage Taskvas projects, tasks, sprints, documents, roadmaps and notes from your AI assistant.",
+  "version": "1.0.0",
+  "websiteUrl": "https://taskvas.com",
+  "repository": {
+    "url": "https://github.com/prismatich/taskvas-mcp-registry",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://taskvas.com/pwa-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://taskvas.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://taskvas.prismatich.com/api/mcp"
+    }
+  ]
+}
