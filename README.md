@@ -44,7 +44,7 @@ Add a remote MCP server with the same URL and start the OAuth sign-in. For clien
 ## Links
 
 - Website: https://taskvas.com
-- Download the apps: https://taskvas.com/descargar
+- Download the apps: https://taskvas.com/download
 - Support: https://taskvas.com/soporte
 - Privacy: https://taskvas.com/privacy
 - Terms: https://taskvas.com/terms
@@ -59,7 +59,7 @@ Taskvas organiza tus proyectos y tu equipo en un solo espacio y los conecta con 
 - En Claude: Configuración → Conectores → Agregar conector personalizado, pega la URL, deja Client ID y Client Secret vacíos, inicia sesión en Taskvas y autoriza los permisos.
 - En Cursor u otro cliente: agrega un servidor MCP remoto con la misma URL e inicia OAuth.
 - Revocar: Taskvas → Configuración → MCP.
-- Necesitas una cuenta de Taskvas: https://taskvas.com
+- Necesitas una cuenta de Taskvas: https://taskvas.com/es
 
 ## License
 
